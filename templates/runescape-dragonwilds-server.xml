@@ -30,9 +30,9 @@ Docker image by indifferentbroccoli.</Overview>
   <Requires>4 CPU cores, 8 GB RAM (2 GB + 1 GB per player), 10 GB storage. Your RuneScape: DragonWilds Player ID.</Requires>
   <License>GPL-3.0</License>
   <ExtraSearchTerms>runescape dragonwilds jagex dedicated server steam</ExtraSearchTerms>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/8f802b85a8f1002967f4943f76e1d645d1ffb061/ss_8f802b85a8f1002967f4943f76e1d645d1ffb061.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/ae64662c060ee16121ab3783bd39efb21f8827a1/ss_ae64662c060ee16121ab3783bd39efb21f8827a1.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/d16ec143fa679838d2a88c25798becde17990500/ss_d16ec143fa679838d2a88c25798becde17990500.1920x1080.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/runescape-dragonwilds-server-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/runescape-dragonwilds-server-screenshot-2.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/runescape-dragonwilds-server-screenshot-3.jpg</Screenshot>
   <Config Name="Game Port" Target="7777" Default="7777" Mode="udp" Description="UDP game port. Forward it on your router. The host port and the container port must be the same as DEFAULT_PORT." Type="Port" Display="always" Required="true" Mask="false">7777</Config>
   <Config Name="Server Files" Target="/home/steam/server-files" Default="/mnt/user/appdata/runescape-dragonwilds" Mode="rw" Description="Server files, saves, and configuration." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/runescape-dragonwilds</Config>
   <Config Name="Owner ID" Target="OWNER_ID" Default="" Mode="" Description="Required. Your RuneScape: DragonWilds Player ID. Find it at the bottom of the in-game Settings menu." Type="Variable" Display="always" Required="true" Mask="false"/>

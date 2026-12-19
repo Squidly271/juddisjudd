@@ -34,9 +34,9 @@ Docker image by indifferentbroccoli.</Overview>
   <Requires>4 CPU cores, 4 GB RAM (8 GB recommended), 10 GB storage. A Hytale account to authenticate the server.</Requires>
   <License>GPL-3.0</License>
   <ExtraSearchTerms>hytale hypixel dedicated server</ExtraSearchTerms>
-  <Screenshot>https://cdn.hytale.com/5e7b9e9b50cbcd001176c5ad_1___zone_1_shadows.jpg</Screenshot>
-  <Screenshot>https://cdn.hytale.com/5e7b9eab50cbcd001176c5b3_4___fight_with_skeleton_archer.jpg</Screenshot>
-  <Screenshot>https://cdn.hytale.com/5e7b9ead50cbcd001176c5b5_5___zone_3_exploration.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/hytale-server-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/hytale-server-screenshot-2.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/hytale-server-screenshot-3.jpg</Screenshot>
   <Config Name="Game Port" Target="5520" Default="5520" Mode="udp" Description="UDP game port (QUIC). Forward it on your router. Must be the same as DEFAULT_PORT." Type="Port" Display="always" Required="true" Mask="false">5520</Config>
   <Config Name="Server Files" Target="/home/hytale/server-files" Default="/mnt/user/appdata/hytale" Mode="rw" Description="Server files, worlds, mods, config, backups, and saved authentication." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/hytale</Config>
   <Config Name="Server Name" Target="SERVER_NAME" Default="HytaleServer" Mode="" Description="Name of the server." Type="Variable" Display="always" Required="true" Mask="false">HytaleServer</Config>
