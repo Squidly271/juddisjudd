@@ -32,9 +32,9 @@ Docker image by indifferentbroccoli.</Overview>
   <Requires>4 CPU cores at 2.8 GHz, 2 GB RAM (more than 4 GB recommended), 2 GB storage.</Requires>
   <License>GPL-3.0</License>
   <ExtraSearchTerms>valheim iron gate dedicated server steam bepinex thunderstore crossplay</ExtraSearchTerms>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/5a31353178f635b67f0c8720ebb8a1a95b637276/ss_5a31353178f635b67f0c8720ebb8a1a95b637276.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/bc7c361dab1780543a3ceca50c8fba831e5bc8db/ss_bc7c361dab1780543a3ceca50c8fba831e5bc8db.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/ss_a600a7d4ca954543e22f571a9629521a13f82143.1920x1080.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/valheim-server-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/valheim-server-screenshot-2.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/valheim-server-screenshot-3.jpg</Screenshot>
   <Config Name="Game Port 1" Target="2456" Default="2456" Mode="udp" Description="UDP game port. Forward it on your router. Must be the same as PORT." Type="Port" Display="always" Required="true" Mask="false">2456</Config>
   <Config Name="Game Port 2" Target="2457" Default="2457" Mode="udp" Description="UDP query port. Forward it on your router. Must be PORT + 1." Type="Port" Display="always" Required="true" Mask="false">2457</Config>
   <Config Name="Server Files" Target="/valheim" Default="/mnt/user/appdata/valheim" Mode="rw" Description="Valheim server files." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/valheim</Config>

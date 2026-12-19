@@ -35,9 +35,9 @@ Docker image by indifferentbroccoli.</Overview>
     <Tag>wine</Tag>
     <TagDescription>Wine build</TagDescription>
   </Branch>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/09a1e99c47ba7ffb2413c4708a9f5fbef1397652/ss_09a1e99c47ba7ffb2413c4708a9f5fbef1397652.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/9c2db32975d266f1051f77e46d347a118c824c57/ss_9c2db32975d266f1051f77e46d347a118c824c57.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/4cc606e46868db2159ced08f6fe585a03d7e360f/ss_4cc606e46868db2159ced08f6fe585a03d7e360f.1920x1080.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/enshrouded-server-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/enshrouded-server-screenshot-2.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/enshrouded-server-screenshot-3.jpg</Screenshot>
   <Config Name="Query Port" Target="15637" Default="15637" Mode="udp" Description="UDP query port. Forward it on your router. Must be the same as QUERY_PORT." Type="Port" Display="always" Required="true" Mask="false">15637</Config>
   <Config Name="Server Files" Target="/home/steam/enshrouded" Default="/mnt/user/appdata/enshrouded" Mode="rw" Description="Server files, saves, and enshrouded_server.json." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/enshrouded</Config>
   <Config Name="Server Name" Target="SERVER_NAME" Default="EnshroudedServer" Mode="" Description="Display name of the server." Type="Variable" Display="always" Required="true" Mask="false">EnshroudedServer</Config>

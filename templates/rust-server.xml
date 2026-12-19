@@ -34,9 +34,9 @@ Docker image by indifferentbroccoli.</Overview>
   <Requires>4 CPU cores, 8 GB RAM (more than 12 GB recommended), 20 GB storage.</Requires>
   <License>GPL-3.0</License>
   <ExtraSearchTerms>rust facepunch dedicated server steam oxide umod rcon</ExtraSearchTerms>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.1920x1080.jpg</Screenshot>
-  <Screenshot>https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/rust-server-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/rust-server-screenshot-2.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/juddisjudd/unraid-templates/main/images/rust-server-screenshot-3.jpg</Screenshot>
   <Config Name="Game Port" Target="28015" Default="28015" Mode="tcp" Description="Game port (TCP). Must be the same as SERVER_PORT." Type="Port" Display="always" Required="true" Mask="false">28015</Config>
   <Config Name="Game Port UDP" Target="28015" Default="28015" Mode="udp" Description="Game port (UDP). Forward it on your router. Must be the same as SERVER_PORT." Type="Port" Display="always" Required="true" Mask="false">28015</Config>
   <Config Name="RCON Port" Target="28016" Default="28016" Mode="tcp" Description="RCON port (TCP). Must be the same as RCON_PORT." Type="Port" Display="always" Required="true" Mask="false">28016</Config>
